@@ -1,11 +1,9 @@
-<p align="center"><img src="">
+<p align="center"><img src="https://64.media.tumblr.com/854843b3b787e1ff2c399d1e2221c615/4eba278607a88c41-02/s400x600/b2392a11d399313e90d99e12320c6489b68924a4.gifv">
 
-<p align="center"><img src="" />
-
-<p align="center">$\color{#991d14}{\textsf{ "I too have a destiny
+<p align="center">$\color{#bb7691}{\textsf{ "I too have a destiny
 This death will be art" }}$ 
 <br>
-<img align="right" width="200" height="200" src="">
+<img align="right" width="200" height="270" src="https://64.media.tumblr.com/0b308a736c92f671f10d255f96806f47/c8bdf9e0f26229bc-66/s250x400/84b602975a105cc030372d05c096894c8ff85886.pnj">
 
 ### Edgar/'Nary
 
@@ -17,19 +15,19 @@ man I really should have ÁronDNI themed this instead /silly
 <img src="https://64.media.tumblr.com/4724d20bddead8739a8f764a0eed697a/d97c1de8a6d6bf1e-8f/s250x400/46031080169f757d8da4ed84fbbbc1044736cefd.pnj"width="100" height="50">
 <img src="https://64.media.tumblr.com/9d1d7309e85406b9887be22b0eb42bd2/bedca61156743c81-dd/s100x200/4371dc8c06dc760cdaeded9ff4ad1e1cf5742246.gifv"width="100" height="50">
 <img src="https://64.media.tumblr.com/7309535162be1e082184b55679200ede/87b7984b993082ec-19/s100x200/92d03097c4252cd7e292c721a2cdaf119739b7f9.gifv"width="100" height="50">
-<img src="https://64.media.tumblr.com/485c41eaa99f72ef285ebf3bdb29edce/87b7984b993082ec-c0/s100x200/5325e4800aa6e9b0a3089165f6b33c62f2b51b54.pnj"width="100" height="50">
+<img src="https://64.media.tumblr.com/5af5a16898391e32e413884f190543d9/6e7054b78b9755f6-39/s100x200/51e6f36deccac0b87e06c5b2d0b296ddaf265fbb.pnj"width="100" height="50">
 <img src="https://64.media.tumblr.com/b7a8cfb3ec42ff21eb0c36a9b573a8fd/992ae4928a617b09-eb/s100x200/25ee5bb80d67883cee83551a9e5fe44e87dcb52e.gifv"width="100" height="50">
-<img src=""width="100" height="50">
-<img src=""width="100" height="50">
-<img src=""width="100" height="50">
-<img src=""width="100" height="50">
-<img src=""width="100" height="50">
+<img src="https://64.media.tumblr.com/73be3d3535873d62c8897564af144fd9/e4a0bbfbab0a44fe-5d/s100x200/01508fcad7dd9822b809dd6b06ce54f3b23aec29.gifv"width="100" height="50">
+<img src="https://64.media.tumblr.com/0f0ee2cfa78652891226b2cc544d901d/6698645e1ce89c1b-8f/s100x200/b87d74b3e58f4800bafa3f2003900c72de87caf9.gifv"width="100" height="50">
+<img src="https://64.media.tumblr.com/3580da2aec4c18c5fe24dbdba7c318a6/864bec18a3a83ea0-6f/s2048x3072/0746c3665efdd09e028b8239bc035696d9cc7fa2.pnj"width="100" height="50">
+<img src="https://64.media.tumblr.com/007ff67deff1133318af3baf4e8ae353/80963b29367cf397-c6/s500x750/96476181a0ca781015591a3207184dd5aa31d829.pnj"width="100" height="50">
+<img src="https://64.media.tumblr.com/0480488dc5d93f97f834a77a09210959/80963b29367cf397-51/s500x750/fb33ac400b1b14a86c4f708f8ce21d5fcbe2bea4.pnj"width="100" height="50">
   
-  <p align="center"><img src="https://64.media.tumblr.com/e38cd3c3319e0e23e1e83e30ef00187b/013a9452e8620369-06/s75x75_c1/feef7d2836b04b2b9355d867a35087953193d42b.gifv"><p align="left"><img src="https://komarev.com/ghpvc/?username=CanaryPr0ject&color=a60a02&style=flat-square&label=get-well-card-signatures" />
+  <p align="center"><img src="https://64.media.tumblr.com/b05fd61366e80634845c80930d5eabd6/bc4c6b2e3b8b7b2b-a4/s2048x3072/6a20ad84a8e169acc45820d73326b557eba07e31.pnj"><p align="left"><img src="https://komarev.com/ghpvc/?username=DrResin&color=a60a02&style=flat-square&label=engraved" />
     <br>
     
 
-<img align="left" width="160" height="200" src="">
+<img align="left" width="200" height="200" src="https://64.media.tumblr.com/b774a61b34c1c4cbd7751bb68b8f31d5/b4856b2ac570c108-e1/s400x600/fb3129f4f750e35d4ce0d16a5ac9c5a7013d647b.gifv">
 
 <p align="right">I digitally paint, do photography,sew and cosplay in my freetime! <br>
 My main intersts are MCYT (Hermitcraft, Life Series, POW SMPs) <br>
@@ -46,9 +44,11 @@ I also love TTRPGs CRAZY BAD, please I miss playing HMU <br>
 <img src="https://64.media.tumblr.com/ddc1c7a06487ea313e85934d1824d319/be7300995b975a06-9f/s100x200/01a01ac35847b75a4331ad5c1d5791bff45ee1fb.gifv"width="100" height="50">
 <img src="https://64.media.tumblr.com/8d5c303a770ae024632327f63d7269ad/ccd0083ebc72c0ee-11/s400x600/bb65222bfc8aee5111aee716150d1d10ff61e0df.gifv"width="100" height="50">
 <img src="https://64.media.tumblr.com/0b250c54dea4229df5d7a47f7c011911/7bf7ca88a92b27d3-15/s100x200/d187c8626a11c36fb01b06a0b5c69a78334cf03f.gifv"width="100" height="50">
-<img align="right" src="https://i.postimg.cc/mg1vRVhS/the.png"width="150" height="150">
 
-<p align="center">$\color{#991d14}{\textsf{ "The people will speak of this day from near and afar
+<p align="center">$\color{#bb7691}{\textsf{ "The people will speak of this day from near and afar
 This event will be history" }}$ 
   
-<p align="center"><img src="">
+  <p align="center"><img src="https://64.media.tumblr.com/854843b3b787e1ff2c399d1e2221c615/4eba278607a88c41-02/s400x600/b2392a11d399313e90d99e12320c6489b68924a4.gifv">
+
+<p align="center">If you are still here, this is your sign to join our VSMP fangame server(+15), <b><a href=https://discord.gg/GxUhc7kzj">Yurihurst!</a></b>
+<p align="center"><img src="https://64.media.tumblr.com/b2aeed27a97e15afad15e0e85b3ae39e/e361e2152b57b05c-78/s2048x3072/a49fe383f322eb86d853540b02553cd92bcf20d8.pnj"width="200" height="130">
